@@ -10,8 +10,8 @@ flowchart LR
     E["5. Langfuse에 올리기"]
   end
   subgraph GPU["GPU 구역 (Colab A100)"]
-    B["2. 반입 준비 (처음 한 번만 인터넷)<br/>wheel · 모델 파일"]
-    C["3. 인터넷 차단 후<br/>설치 → EXAONE → 평가 → 반출 zip"]
+    B["2. 반입 준비<br/>(처음 한 번만 인터넷)<br/>wheel · 모델 파일"]
+    C["3. 인터넷 차단 후<br/>설치 → EXAONE<br/>→ 평가 → 반출 zip"]
   end
   A -- "Drive" --> B --> C
   C -- "Drive" --> D --> E

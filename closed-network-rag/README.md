@@ -93,13 +93,13 @@ AI 과정 수업 노트 70개를 검색해서 답하는 RAG이다. 이 프로젝
 flowchart LR
   subgraph MAC["Mac · 운영 구역"]
     direction TB
-    NOTE["수업 노트 70개<br/>조각 2,254개"] --> IDX[("Qdrant 벡터 + BM25")]
+    NOTE["수업 노트 70개<br/>조각 2,254개"] --> IDX[("Qdrant 벡터<br/>+ BM25")]
     ZIP["반입 zip<br/>코드 · 인덱스"]
     CHK["반출 검사<br/>SHA-256 대조"]
     LF[("Langfuse<br/>self-hosted · 127.0.0.1")]
-    API["FastAPI 확인 화면"]
+    API["FastAPI<br/>확인 화면"]
   end
-  subgraph GPU["Colab A100 · GPU 구역 (외부 접속 차단)"]
+  subgraph GPU["Colab A100 · GPU 구역<br/>(외부 접속 차단)"]
     direction TB
     WH["wheel만으로 설치<br/>pip --no-index"] --> GUARD["socket 가드<br/>127.0.0.1만 허용"]
     GUARD --> VLLM["vLLM 0.35<br/>EXAONE-4.0-32B-AWQ"]
@@ -128,13 +128,13 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-  Q([질문]) --> RW["rewrite<br/>노트식 검색어 2개 만들기"]
-  RW --> RT["retrieve<br/>검색어마다 하이브리드 검색 → RRF → 리랭커"]
-  RT --> GR["grade<br/>질문에 맞는 조각 선택"]
+  Q([질문]) --> RW["rewrite<br/>노트식 검색어<br/>2개 만들기"]
+  RW --> RT["retrieve<br/>검색어마다 검색<br/>RRF → 리랭커"]
+  RT --> GR["grade<br/>맞는 조각 선택"]
   GR -- "없음 (검색 2번까지)" --> RW
   GR -- "있음" --> GE["generate<br/>출처 붙여 답함"]
   GE -- "맞는 조각 없음" --> END1([끝])
-  GE --> CK["check<br/>답이 조각에 근거했나"]
+  GE --> CK["check<br/>근거 확인"]
   CK -- "근거 부족 (답 2번까지)" --> GE
   CK -- "통과" --> END1
 
@@ -150,19 +150,19 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-  Q([질문]) --> FI["first<br/>질문 그대로 하이브리드 + 리랭커"]
+  Q([질문]) --> FI["first<br/>질문 그대로 검색<br/>+ 리랭커"]
   FI --> RO{"route<br/>LLM 없이 판단"}
-  RO -- "multi<br/>연결 표현 + 노트 2개 이상" --> DE["decompose<br/>개념별 검색어 최대 3개"]
+  RO -- "multi<br/>연결 표현 + 노트 2개 이상" --> DE["decompose<br/>개념별 검색어<br/>최대 3개"]
   RO -- "direct<br/>1위 점수 ≥ 0.5" --> GE
   RO -- "rewrite<br/>그 밖" --> RW["rewrite"]
-  DE -- "개념 2개 이상" --> RM["retrieve_multi<br/>개념당 3조각 · 번갈아 담기"]
+  DE -- "개념 2개 이상" --> RM["retrieve_multi<br/>개념당 3조각<br/>번갈아 담기"]
   DE -- "개념 1개 (multi_one)" --> GE
   RM --> GE
   RW --> RT["retrieve"] --> GR["grade"]
   GR -- "없음 (검색 2번까지)" --> RW
-  GR -- "있음" --> GE["generate<br/>스트리밍 · 첫 글자 시간이 여기서 정해짐"]
+  GR -- "있음" --> GE["generate<br/>스트리밍<br/>(첫 글자 시간)"]
   GE -- "맞는 조각 없음" --> END2([끝])
-  GE --> CK["check<br/>결과만 표시 · 답을 다시 쓰지 않음"]
+  GE --> CK["check<br/>결과만 표시"]
   CK --> END2
 
   classDef llm fill:#EEEDFE,stroke:#534AB7,color:#3C3489

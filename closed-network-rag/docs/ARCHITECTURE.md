@@ -14,7 +14,7 @@
 ```mermaid
 flowchart LR
   Q["질문"] --> D["의미 검색<br/>bge-m3 → Qdrant<br/>코사인 상위 30"]
-  Q --> K["키워드 검색<br/>kiwipiepy 형태소 → BM25<br/>상위 30"]
+  Q --> K["키워드 검색<br/>kiwipiepy 형태소<br/>→ BM25 상위 30"]
   D --> F["RRF로 합치기<br/>k = 60"]
   K --> F
   F --> R["리랭커<br/>bge-reranker-v2-m3<br/>앞 10개 · fp16 · 512토큰"]
