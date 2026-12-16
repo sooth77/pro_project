@@ -130,9 +130,9 @@ flowchart LR
 flowchart TD
   Q([질문]) --> RW["rewrite<br/>노트식 검색어 2개 만들기"]
   RW --> RT["retrieve<br/>검색어마다 하이브리드 검색 → RRF → 리랭커"]
-  RT --> GR["grade<br/>질문에 맞는 조각 고르기"]
+  RT --> GR["grade<br/>질문에 맞는 조각 선택"]
   GR -- "없음 (검색 2번까지)" --> RW
-  GR -- "있음" --> GE["generate<br/>출처 붙여 답하기"]
+  GR -- "있음" --> GE["generate<br/>출처 붙여 답함"]
   GE -- "맞는 조각 없음" --> END1([끝])
   GE --> CK["check<br/>답이 조각에 근거했나"]
   CK -- "근거 부족 (답 2번까지)" --> GE
