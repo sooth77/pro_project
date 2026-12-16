@@ -9,7 +9,7 @@ AI 과정 수업 노트 70개를 검색해서 답하는 RAG이다. 이 프로젝
 
 ![확인 화면 시연: 질문하면 답이 나오고, 갈림길·첫 글자 시간·출처·진행 과정이 함께 보인다](docs/images/demo.gif)
 
-*인터넷을 차단한 Colab GPU(A100)에서 띄운 FastAPI 확인 화면이다(2배속). 고화질 영상: [docs/images/demo.mp4](docs/images/demo.mp4)*
+*인터넷을 차단한 Colab GPU(A100)에서 띄운 FastAPI 확인 화면이다(2배속).*
 
 ## 결과 요약
 
