@@ -1,0 +1,15 @@
+# Colab(GPU 구역)에 반입할 패키지. 노트북 3번 셀이 이 목록으로 wheel 파일을 받아 Drive 보관함에 넣고,
+# 4번 셀이 인터넷 없이(--no-index) 설치한다.
+# vllm, torch, transformers, sentence-transformers는 vllm이 맞는 버전을 고르도록 비워 둔다.
+# 실제로 받은 버전은 보관함의 lock.txt와 평가 결과의 run_manifest.json에 남는다.
+vllm
+sentence-transformers
+qdrant-client==1.20.0
+kiwipiepy==0.24.1
+kiwipiepy_model==0.24.0
+rank-bm25==0.2.2
+langgraph==1.2.22
+langchain-core==1.8.0
+langchain-openai==1.8.0
+fastapi
+uvicorn

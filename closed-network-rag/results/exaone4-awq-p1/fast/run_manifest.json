@@ -1,0 +1,57 @@
+{
+  "run_id": "exaone4-awq-p1-fast",
+  "started_at": "2026-12-13 11:14:38",
+  "finished_at": "2026-12-13 11:17:45",
+  "args": [
+    "--limit",
+    "15",
+    "--workers",
+    "1"
+  ],
+  "llm": {
+    "repo": "LGAI-EXAONE/EXAONE-4.0-32B-AWQ",
+    "served_name": "exaone",
+    "path": "LGAI-EXAONE/EXAONE-4.0-32B-AWQ",
+    "max_model_len": 16384
+  },
+  "retrieval": {
+    "embedding_model": "BAAI/bge-m3",
+    "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "reranker": "BAAI/bge-reranker-v2-m3"
+  },
+  "flow": "fast",
+  "prompt_version": "2026-11-15.1+fast.1",
+  "versions": {
+    "python": "3.13.18",
+    "vllm": "0.35.0",
+    "torch": "2.14.0",
+    "transformers": "5.24.1",
+    "sentence-transformers": "5.7.0",
+    "qdrant-client": "1.20.0",
+    "langgraph": "1.2.22",
+    "langchain-core": "1.8.0",
+    "langchain-openai": "1.8.0",
+    "openai": "2.54.0",
+    "kiwipiepy": "0.24.1",
+    "rank-bm25": "0.2.2"
+  },
+  "offline_guard": {
+    "enabled": true,
+    "blocked": 0,
+    "destinations": []
+  },
+  "inputs": {
+    "original": "9d7c44094c53440516ff4ba7febff6e6a00c22401293f54e634954c3c0495acd",
+    "paraphrase": "a7e7f79ce7539e622ede14527cf1cb492634331dbead659d12efc3b9bb6b83fa",
+    "multi": "e6368120b33a2d055a47a7485283dce58f3aa64e6df9d27ea4d31f482b9fc43f"
+  },
+  "files": {
+    "answers.jsonl": "69913c804242c27ea271fa916fe5892f2d403e527659c3d863a82fef96eac3a3",
+    "summary.json": "68956aac144d4ab6664c41b79407c0960ef193f6f4329a23feaeca8e5c062820",
+    "summary.txt": "879e955315f8e54a7a8ef025c7798a516db5963c4d433c26cc339303ebb94cba",
+    "answers.md": "322c7dbd32fbaaea74c022c3f75d5e1515834eb78dcb2463fc03a9b0a1764844",
+    "scores.jsonl": "9d6ae701a32d2642d0d75f9a99c7c6683aed8c873fd5a0d433a55120ce83e84f",
+    "run_scores.json": "32dccab8bb2881cb69a75638825da39bdc02588c4059bdc57213c0976538d88d",
+    "scores_summary.txt": "90a46ba60056bb659875157246a7f17d1adc5af4285f9b87a114386f16d6ba07"
+  }
+}

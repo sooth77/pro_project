@@ -1,0 +1,996 @@
+[
+ {
+  "question": "사이킷런에서 오차 기반 점수를 돌리면 값이 음수로 나오던데 왜 그런 거야?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/01-03-머신러닝의-학습과-예측.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "교차 검증 점수에 neg_mean_absolute_error처럼 마이너스가 붙는 이유는?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/01-03-머신러닝의-학습과-예측.md",
+    "6. 교차 검증의 원리와 분할별 평가"
+   ]
+  ]
+ },
+ {
+  "question": "이름처럼 글자로 된 값은 숫자만 받는 모델에 어떻게 넣어?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/01-04-포켓몬-분류로-이해하는-특성-설계.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "포켓몬 이름 같은 문자열은 어떻게 모델 입력으로 바꿔?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/01-04-포켓몬-분류로-이해하는-특성-설계.md",
+    "4. pandas 문자열 메서드와 이름 특성 추출"
+   ],
+   [
+    "02-머신러닝과-딥러닝-기초/01-04-포켓몬-분류로-이해하는-특성-설계.md",
+    "5. 여러 속성의 원 핫 인코딩"
+   ]
+  ]
+ },
+ {
+  "question": "표에 비어 있는 칸이 있으면 어떻게 다뤄야 해?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/01-02-데이터-전처리.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "결측치는 어떤 방법으로 처리해?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/01-02-데이터-전처리.md",
+    "2. 결측치의 의미와 채우기·제외 방법"
+   ]
+  ]
+ },
+ {
+  "question": "분류 결과를 칸으로 정리한 표에서 가로줄이랑 세로줄이 각각 뭘 가리켜?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/02-01-모델-평가-지표.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "confusion_matrix 결과에서 행과 열은 각각 뭘 뜻해?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/02-01-모델-평가-지표.md",
+    "3. 혼동행렬의 TP·FP·FN·TN"
+   ]
+  ]
+ },
+ {
+  "question": "맞힌 비율은 좋아지는데 오차 값도 같이 올라가는 게 말이 돼?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/02-01-보충-손실과-학습-곡선.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "정확도는 올랐는데 손실도 같이 커지는 건 왜 그래?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/02-01-보충-손실과-학습-곡선.md",
+    "2. 정답 여부와 정답 확률의 차이"
+   ],
+   [
+    "02-머신러닝과-딥러닝-기초/02-01-보충-손실과-학습-곡선.md",
+    "3. 정확도 상승과 손실 증가가 함께 나타나는 경우"
+   ]
+  ]
+ },
+ {
+  "question": "앞으로의 판매량을 맞힐 때 시간 순서를 섞어서 나누면 뭐가 문제야?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/02-03-수치-예측의-전체-흐름.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "미래 수요를 예측할 때 데이터를 무작위로 나누면 안 되는 이유는?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/02-03-수치-예측의-전체-흐름.md",
+    "5. 예측 시점에 맞는 데이터 분할"
+   ]
+  ]
+ },
+ {
+  "question": "파이토치 분류 손실 함수에 소프트맥스 거친 값을 줘야 해, 아니면 그 전 점수를 줘야 해?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/03-02-PyTorch와-텐서.md",
+   "03-자연어처리-기초/03-01-문장-요약의-원리.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "CrossEntropyLoss에는 확률을 넣어야 해, 로짓을 넣어야 해?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/03-02-PyTorch와-텐서.md",
+    "8. 로짓·정답·손실 함수의 관계"
+   ],
+   [
+    "03-자연어처리-기초/03-01-문장-요약의-원리.md",
+    "7. CrossEntropyLoss와 토큰별 손실"
+   ]
+  ]
+ },
+ {
+  "question": "신경망이 거꾸로 기울기를 전달할 때 미분을 어떻게 이어 붙여?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/03-02-보충-02-미분과-역전파.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "역전파에서 연쇄 법칙은 어떻게 쓰여?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/03-02-보충-02-미분과-역전파.md",
+    "3. 연쇄 법칙과 연결된 변화율"
+   ]
+  ]
+ },
+ {
+  "question": "학습률을 몇 에포크마다 일정 비율로 깎는 스케줄러의 두 설정값이 뭘 뜻해?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/03-02-보충-03-옵티마이저와-학습률.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "StepLR에서 step_size와 gamma는 무슨 뜻이야?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/03-02-보충-03-옵티마이저와-학습률.md",
+    "7. 학습률 스케줄러와 StepLR"
+   ]
+  ]
+ },
+ {
+  "question": "가중치 감쇠를 따로 떼어서 적용하는 버전의 옵티마이저는 원래 것과 뭐가 달라?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/03-02-보충-03-옵티마이저와-학습률.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "Adam과 AdamW는 뭐가 달라?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/03-02-보충-03-옵티마이저와-학습률.md",
+    "5. Adam의 기울기 평균과 제곱 평균"
+   ],
+   [
+    "02-머신러닝과-딥러닝-기초/03-02-보충-03-옵티마이저와-학습률.md",
+    "6. AdamW의 가중치 감쇠"
+   ]
+  ]
+ },
+ {
+  "question": "가장 가까운 이웃 몇 개를 보고 정답을 정하는 방법은 어떻게 동작해?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/보충-거리와-기울기와-선형변환.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "kNN은 새 데이터를 어떻게 분류해?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/보충-거리와-기울기와-선형변환.md",
+    "2. kNN의 거리 계산과 다수결 분류"
+   ]
+  ]
+ },
+ {
+  "question": "이미지 필터를 적용한 뒤 나오는 그림 크기는 어떻게 계산해?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/04-01-Linear와-합성곱-레이어.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "합성곱 레이어의 출력 크기는 커널, 스트라이드, 패딩으로 어떻게 계산해?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/04-01-Linear와-합성곱-레이어.md",
+    "6. 커널·스트라이드·패딩과 출력 크기"
+   ]
+  ]
+ },
+ {
+  "question": "아주 깊은 이미지 신경망에서 앞 층 값을 건너뛰어 더해 주는 연결은 왜 넣어?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/04-02-깊은-CNN과-ResNet.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "ResNet에서 입력을 출력에 더해 주는 이유가 뭐야?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/04-02-깊은-CNN과-ResNet.md",
+    "5. ResNet의 잔차 연결과 입력 더하기"
+   ]
+  ]
+ },
+ {
+  "question": "단어 목록에 없는 새로운 낱말이 들어오면 문장을 쪼개는 도구는 어떻게 해?",
+  "expected_sources": [
+   "03-자연어처리-기초/01-01-텍스트-전처리와-토큰화.md",
+   "03-자연어처리-기초/01-02-단어사전과-SentencePiece.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "사전에 없는 처음 보는 단어를 토크나이저는 어떻게 처리해?",
+  "expected_sections": [
+   [
+    "03-자연어처리-기초/01-01-텍스트-전처리와-토큰화.md",
+    "4. 처음 보는 단어와 서브워드 토큰화"
+   ],
+   [
+    "03-자연어처리-기초/01-02-단어사전과-SentencePiece.md",
+    "3. 시작·종료·패딩·미등록 토큰의 역할"
+   ]
+  ]
+ },
+ {
+  "question": "구글의 서브워드 분할 도구로 바꾼 숫자 목록을 다시 글로 돌리려면 어떻게 해?",
+  "expected_sources": [
+   "03-자연어처리-기초/01-02-단어사전과-SentencePiece.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "SentencePiece에서 토큰 번호를 다시 문장으로 되돌리려면?",
+  "expected_sections": [
+   [
+    "03-자연어처리-기초/01-02-단어사전과-SentencePiece.md",
+    "5. SentencePieceProcessor의 인코딩·디코딩 메서드"
+   ]
+  ]
+ },
+ {
+  "question": "문서에 자주 나오지만 다른 문서엔 드문 단어에 높은 점수를 주는 방식은 어떻게 계산돼?",
+  "expected_sources": [
+   "03-자연어처리-기초/02-01-단어-벡터와-워드-임베딩.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "TF-IDF는 단어의 중요도를 어떻게 계산해?",
+  "expected_sections": [
+   [
+    "03-자연어처리-기초/02-01-단어-벡터와-워드-임베딩.md",
+    "3. TF-IDF와 단어의 중요도"
+   ]
+  ]
+ },
+ {
+  "question": "단어 벡터의 편향을 재는 검사 점수가 마이너스면 무슨 의미야?",
+  "expected_sources": [
+   "03-자연어처리-기초/02-02-WEAT와-단어의-연관성.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "WEAT 점수가 음수로 나오면 어떻게 해석해?",
+  "expected_sections": [
+   [
+    "03-자연어처리-기초/02-02-WEAT와-단어의-연관성.md",
+    "5. WEAT 점수의 부호 해석"
+   ]
+  ]
+ },
+ {
+  "question": "문장들을 그래프로 연결해 중요한 문장을 뽑는 요약 방법은 어떤 단계로 진행돼?",
+  "expected_sources": [
+   "03-자연어처리-기초/03-01-문장-요약의-원리.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "TextRank는 어떤 순서로 요약문을 만들어?",
+  "expected_sections": [
+   [
+    "03-자연어처리-기초/03-01-문장-요약의-원리.md",
+    "3. TextRank와 summarize 함수의 활용"
+   ]
+  ]
+ },
+ {
+  "question": "자동 요약이 정답 요약과 얼마나 겹치는지 보는 지표는 뭘 세는 거야?",
+  "expected_sources": [
+   "03-자연어처리-기초/03-02-요약-데이터와-평가.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "ROUGE는 무엇을 세는 지표야?",
+  "expected_sections": [
+   [
+    "03-자연어처리-기초/03-02-요약-데이터와-평가.md",
+    "6. ROUGE와 토큰 겹침 계산"
+   ]
+  ]
+ },
+ {
+  "question": "번역 모델의 주의 집중 방식 두 가지, 덧셈형과 곱셈형은 뭐가 달라?",
+  "expected_sources": [
+   "03-자연어처리-기초/04-01-RNN과-Seq2seq와-Attention.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "Bahdanau Attention과 Luong Attention은 어떻게 달라?",
+  "expected_sections": [
+   [
+    "03-자연어처리-기초/04-01-RNN과-Seq2seq와-Attention.md",
+    "6. Attention의 참고 비율과 문맥 벡터"
+   ],
+   [
+    "03-자연어처리-기초/04-01-RNN과-Seq2seq와-Attention.md",
+    "7. Attention 점수의 계산 방식"
+   ]
+  ]
+ },
+ {
+  "question": "학습 때 모델이 만든 단어 대신 정답 단어를 다음 입력으로 넣어 주는 방식이 뭐야?",
+  "expected_sources": [
+   "03-자연어처리-기초/04-02-번역-모델의-학습과-생성.md",
+   "03-자연어처리-기초/03-01-문장-요약의-원리.md",
+   "04-LLM-기초/03-02-SFT로-답변을-학습하는-원리.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "Teacher forcing이 뭐야?",
+  "expected_sections": [
+   [
+    "03-자연어처리-기초/04-02-번역-모델의-학습과-생성.md",
+    "4. Teacher forcing과 디코더 입력·정답"
+   ],
+   [
+    "03-자연어처리-기초/03-01-문장-요약의-원리.md",
+    "5. 디코더 입력과 한 칸 이동한 정답"
+   ],
+   [
+    "03-자연어처리-기초/03-01-문장-요약의-원리.md",
+    "8. 학습과 생성에서 다음 입력의 차이"
+   ],
+   [
+    "04-LLM-기초/03-02-SFT로-답변을-학습하는-원리.md",
+    "3. 답변 토큰의 다음 토큰 예측"
+   ]
+  ]
+ },
+ {
+  "question": "번역 모델에서 디코더가 인코더 쪽을 참고할 때 세 가지 입력은 각각 어디서 가져와?",
+  "expected_sources": [
+   "03-자연어처리-기초/05-01-Transformer의-구조와-원리.md",
+   "03-자연어처리-기초/05-02-Transformer의-텐서와-마스크.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "Cross-attention에서 Query, Key, Value는 각각 어디에서 와?",
+  "expected_sections": [
+   [
+    "03-자연어처리-기초/05-01-Transformer의-구조와-원리.md",
+    "3. Query·Key·Value의 역할"
+   ],
+   [
+    "03-자연어처리-기초/05-01-Transformer의-구조와-원리.md",
+    "8. 번역 Transformer의 인코더와 디코더"
+   ]
+  ]
+ },
+ {
+  "question": "문장을 만들 때 미래 단어를 미리 보지 못하게 가리는 건 어떻게 해?",
+  "expected_sources": [
+   "03-자연어처리-기초/05-02-Transformer의-텐서와-마스크.md",
+   "03-자연어처리-기초/05-01-Transformer의-구조와-원리.md",
+   "03-자연어처리-기초/06-01-GPT와-다음-토큰-예측.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "디코더가 아직 생성하지 않은 뒤쪽 토큰을 못 보게 막는 방법은?",
+  "expected_sections": [
+   [
+    "03-자연어처리-기초/05-02-Transformer의-텐서와-마스크.md",
+    "4. 미래 토큰 마스크와 Softmax 계산"
+   ],
+   [
+    "03-자연어처리-기초/06-01-GPT와-다음-토큰-예측.md",
+    "6. Attention 위치와 손실 계산 위치"
+   ]
+  ]
+ },
+ {
+  "question": "생성할 때 무작위성을 조절하는 값을 키우면 답이 어떻게 바뀌어?",
+  "expected_sources": [
+   "03-자연어처리-기초/06-01-GPT와-다음-토큰-예측.md",
+   "07-LLM-서빙-기초/03-D48-비동기와-스트리밍과-생성-제어.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "Temperature를 높이면 생성 결과가 어떻게 달라져?",
+  "expected_sections": [
+   [
+    "03-자연어처리-기초/06-01-GPT와-다음-토큰-예측.md",
+    "7. 확률·Temperature·샘플링의 관계"
+   ]
+  ]
+ },
+ {
+  "question": "구글의 양방향 언어 모델은 사전학습 때 가려진 단어 중 무엇을 맞히게 해?",
+  "expected_sources": [
+   "04-LLM-기초/01-02-BERT의-입력과-사전학습.md",
+   "04-LLM-기초/01-01-문맥-표현과-사전학습.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "BERT의 MLM은 어떤 토큰을 맞히도록 학습해?",
+  "expected_sections": [
+   [
+    "04-LLM-기초/01-02-BERT의-입력과-사전학습.md",
+    "4. MLM의 예측 위치와 입력 변경"
+   ],
+   [
+    "04-LLM-기초/01-01-문맥-표현과-사전학습.md",
+    "5. GPT와 BERT의 문맥 범위와 학습 목표"
+   ]
+  ]
+ },
+ {
+  "question": "그 양방향 모델의 경량판은 모델 크기를 어떤 방식으로 줄였어?",
+  "expected_sources": [
+   "04-LLM-기초/01-03-사전학습-모델의-확장.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "ALBERT는 파라미터 수를 어떻게 줄였어?",
+  "expected_sections": [
+   [
+    "04-LLM-기초/01-03-사전학습-모델의-확장.md",
+    "6. ALBERT의 파라미터 수 절감"
+   ]
+  ]
+ },
+ {
+  "question": "허깅페이스에서 이름만 주면 알맞은 클래스를 골라 주는 두 도구는 각각 뭘 해?",
+  "expected_sources": [
+   "04-LLM-기초/02-01-Hugging-Face의-구성과-입출력.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "AutoTokenizer와 AutoModel은 각각 무슨 일을 해?",
+  "expected_sections": [
+   [
+    "04-LLM-기초/02-01-Hugging-Face의-구성과-입출력.md",
+    "3. AutoTokenizer·AutoModel과 체크포인트 로딩"
+   ]
+  ]
+ },
+ {
+  "question": "배치마다 길이를 맞춰 빈칸을 채워 주는 도구는 왜 필요해?",
+  "expected_sources": [
+   "04-LLM-기초/02-02-텍스트-분류의-학습과-평가.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "DataCollatorWithPadding은 왜 써?",
+  "expected_sections": [
+   [
+    "04-LLM-기초/02-02-텍스트-분류의-학습과-평가.md",
+    "5. 동적 패딩과 DataCollatorWithPadding"
+   ]
+  ]
+ },
+ {
+  "question": "질문 앞에 예시 몇 개를 보여 주고 답하게 하는 방식이 뭐야?",
+  "expected_sources": [
+   "04-LLM-기초/03-01-LLM과-프롬프트와-지시-학습.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "Few-shot 프롬프트가 뭐야?",
+  "expected_sections": [
+   [
+    "04-LLM-기초/03-01-LLM과-프롬프트와-지시-학습.md",
+    "5. Zero-shot·One-shot·Few-shot의 입력 예시"
+   ]
+  ]
+ },
+ {
+  "question": "지시 따르기 학습에서 질문 쪽 글자는 오차 계산할 때 어떻게 빼?",
+  "expected_sources": [
+   "04-LLM-기초/03-02-SFT로-답변을-학습하는-원리.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "SFT에서 질문 부분의 토큰은 손실 계산에서 어떻게 처리해?",
+  "expected_sections": [
+   [
+    "04-LLM-기초/03-02-SFT로-답변을-학습하는-원리.md",
+    "4. 입력 토큰과 손실 라벨의 구성"
+   ]
+  ]
+ },
+ {
+  "question": "사람이 더 좋다고 고른 답을 점수로 매기는 모델은 어떤 데이터로 배워?",
+  "expected_sources": [
+   "04-LLM-기초/03-03-보상-모델과-답변-선호-학습.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "보상 모델은 어떤 형태의 데이터로 학습해?",
+  "expected_sections": [
+   [
+    "04-LLM-기초/03-03-보상-모델과-답변-선호-학습.md",
+    "2. 같은 질문의 선호·비선호 답변 쌍"
+   ],
+   [
+    "04-LLM-기초/03-03-보상-모델과-답변-선호-학습.md",
+    "3. combinations 함수와 순위 데이터 변환"
+   ]
+  ]
+ },
+ {
+  "question": "강화학습으로 언어 모델을 조정할 때 변화 폭을 자르는 장치는 왜 있어?",
+  "expected_sources": [
+   "04-LLM-기초/03-04-PPO로-생성-모델을-조정하는-원리.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "PPO에서 clipping은 왜 필요해?",
+  "expected_sections": [
+   [
+    "04-LLM-기초/03-04-PPO로-생성-모델을-조정하는-원리.md",
+    "6. PPO의 확률 비율과 Clipping"
+   ]
+  ]
+ },
+ {
+  "question": "적은 수의 추가 행렬만 학습하는 미세조정은 왜 메모리를 덜 써?",
+  "expected_sources": [
+   "04-LLM-기초/03-05-LLM의-메모리와-계산을-줄이는-원리.md",
+   "05-LLM-활용/10-QLoRA와-미세조정-평가.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "LoRA를 쓰면 왜 학습에 필요한 메모리가 줄어?",
+  "expected_sections": [
+   [
+    "04-LLM-기초/03-05-LLM의-메모리와-계산을-줄이는-원리.md",
+    "3. LoRA의 작은 추가 행렬"
+   ],
+   [
+    "05-LLM-활용/10-QLoRA와-미세조정-평가.md",
+    "2. 작은 추가 행렬을 학습하는 LoRA의 원리"
+   ]
+  ]
+ },
+ {
+  "question": "검색 결과를 다시 정렬하는 모델을 처음부터 전체 문서에 쓰지 않는 이유가 뭐야?",
+  "expected_sources": [
+   "05-LLM-활용/02-RAG의-검색-개선.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "리랭커는 왜 1차 검색으로 후보를 줄인 뒤에 적용해?",
+  "expected_sections": [
+   [
+    "05-LLM-활용/02-RAG의-검색-개선.md",
+    "3. 후보를 찾은 뒤 순서와 중복을 조정하는 방법"
+   ]
+  ]
+ },
+ {
+  "question": "검색 상위 결과가 다 비슷비슷한 내용일 때 다양하게 만드는 방법은?",
+  "expected_sources": [
+   "05-LLM-활용/02-RAG의-검색-개선.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "검색 결과 상위가 거의 같은 내용으로만 채워질 때 쓰는 방법은?",
+  "expected_sections": [
+   [
+    "05-LLM-활용/02-RAG의-검색-개선.md",
+    "3. 후보를 찾은 뒤 순서와 중복을 조정하는 방법"
+   ]
+  ]
+ },
+ {
+  "question": "부서마다 열람 권한이 다를 때 문서 검색은 어떻게 막아야 해?",
+  "expected_sources": [
+   "05-LLM-활용/03-프라이빗-RAG의-구성과-운영.md",
+   "06-데이터-엔지니어링/04-D44-폐쇄망의-RAG-구성과-복구.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "사용자마다 볼 수 있는 문서가 다를 때 RAG 검색은 어떻게 해야 해?",
+  "expected_sections": [
+   [
+    "05-LLM-활용/03-프라이빗-RAG의-구성과-운영.md",
+    "3. 사용자에게 허용된 문서에서 검색하는 방법"
+   ]
+  ]
+ },
+ {
+  "question": "그래프로 에이전트 흐름을 짤 때 상황에 따라 다음 단계로 갈라지게 하려면 뭘 써?",
+  "expected_sources": [
+   "05-LLM-활용/05-Agent와-LangGraph.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "LangGraph에서 조건에 따라 다음 노드를 고르려면 어떤 메서드를 써?",
+  "expected_sections": [
+   [
+    "05-LLM-활용/05-Agent와-LangGraph.md",
+    "4. LangGraph의 상태·노드·연결로 실행을 표현하는 방법"
+   ],
+   [
+    "05-LLM-활용/05-Agent와-LangGraph.md",
+    "2. 검색 결과에 따라 다음 경로 고르기"
+   ]
+  ]
+ },
+ {
+  "question": "모델에 외부 기능을 연결하는 표준 규약에서 세 가지 제공 요소는 각각 뭐야?",
+  "expected_sources": [
+   "05-LLM-활용/06-에이전트의-계획과-MCP와-복구.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "MCP의 Tools, Resources, Prompts는 각각 뭐야?",
+  "expected_sections": [
+   [
+    "05-LLM-활용/06-에이전트의-계획과-MCP와-복구.md",
+    "3. 여러 앱이 도구를 연결하는 공통 규칙인 MCP"
+   ],
+   [
+    "05-LLM-활용/06-에이전트의-계획과-MCP와-복구.md",
+    "1. MCP 호출 메시지에서 각 이름의 역할 확인"
+   ]
+  ]
+ },
+ {
+  "question": "엑셀처럼 칸으로 된 자료가 섞인 문서를 검색용으로 넣을 때 뭘 지켜야 해?",
+  "expected_sources": [
+   "05-LLM-활용/08-멀티모달-RAG.md",
+   "06-데이터-엔지니어링/01-D41-문서-수집과-정제.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "표가 들어 있는 문서를 RAG에 넣을 때 무엇을 보존해야 해?",
+  "expected_sections": [
+   [
+    "05-LLM-활용/08-멀티모달-RAG.md",
+    "6. 표의 수치를 계산할 수 있는 자료로 만드는 방법"
+   ],
+   [
+    "06-데이터-엔지니어링/01-D41-문서-수집과-정제.md",
+    "2. 문서 형식에 맞춰 본문과 구조를 추출하는 방법"
+   ]
+  ]
+ },
+ {
+  "question": "작은 추가 가중치를 원래 모델에 아예 녹여 넣는 작업을 뭐라고 불러?",
+  "expected_sources": [
+   "05-LLM-활용/10-QLoRA와-미세조정-평가.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "LoRA 어댑터를 기본 모델 가중치에 합치는 걸 뭐라고 해?",
+  "expected_sections": [
+   [
+    "05-LLM-활용/10-QLoRA와-미세조정-평가.md",
+    "8. 학습한 모델을 다시 사용하는 데 필요한 정보"
+   ]
+  ]
+ },
+ {
+  "question": "전체를 다시 돌리지 않고 수정된 파일만 새로 처리하려면 어떻게 해?",
+  "expected_sources": [
+   "06-데이터-엔지니어링/02-D42-데이터-파이프라인과-변경분-처리.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "바뀐 문서만 골라서 다시 처리하려면 어떻게 해?",
+  "expected_sections": [
+   [
+    "06-데이터-엔지니어링/02-D42-데이터-파이프라인과-변경분-처리.md",
+    "4. 추가·수정·삭제된 문서만 처리하는 증분 처리"
+   ],
+   [
+    "06-데이터-엔지니어링/02-D42-데이터-파이프라인과-변경분-처리.md",
+    "1. 문서 ID와 내용 해시로 변경분 선택"
+   ]
+  ]
+ },
+ {
+  "question": "인터넷이 끊긴 환경에서 벡터 변환, 찾기, 답변 만들기를 각각 다른 서버로 두는 이유는?",
+  "expected_sources": [
+   "06-데이터-엔지니어링/04-D44-폐쇄망의-RAG-구성과-복구.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "폐쇄망 RAG에서 임베딩, 검색, 생성을 서비스로 나누는 이유는?",
+  "expected_sections": [
+   [
+    "06-데이터-엔지니어링/04-D44-폐쇄망의-RAG-구성과-복구.md",
+    "3. 임베딩·검색·생성을 내부 서비스로 연결하는 방법"
+   ]
+  ]
+ },
+ {
+  "question": "언어 모델에게 만들어 낸 학습 데이터를 채점시킬 때 어떤 항목을 보게 해?",
+  "expected_sources": [
+   "06-데이터-엔지니어링/05-D45-합성-학습-데이터-생성과-평가.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "LLM을 평가자로 써서 합성 데이터를 검수할 때 무엇을 판정하게 해?",
+  "expected_sections": [
+   [
+    "06-데이터-엔지니어링/05-D45-합성-학습-데이터-생성과-평가.md",
+    "4. 형식과 답변 내용을 단계별로 검사하는 방법"
+   ],
+   [
+    "06-데이터-엔지니어링/05-D45-합성-학습-데이터-생성과-평가.md",
+    "5. 모델 평가와 사람의 검수로 선별 기준을 다듬는 방법"
+   ]
+  ]
+ },
+ {
+  "question": "파이썬 웹 API에서 생성 길이 값이 허용 범위를 넘으면 어떤 답이 돌아가?",
+  "expected_sources": [
+   "07-LLM-서빙-기초/02-D47-FastAPI와-추론-API.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "FastAPI에서 max_tokens가 범위를 벗어난 요청이 오면 어떤 응답이 나가?",
+  "expected_sections": [
+   [
+    "07-LLM-서빙-기초/02-D47-FastAPI와-추론-API.md",
+    "3. 모델에 전달하기 전에 입력을 검사하는 이유"
+   ],
+   [
+    "07-LLM-서빙-기초/02-D47-FastAPI와-추론-API.md",
+    "1. 질문과 생성 길이의 입력 조건"
+   ]
+  ]
+ },
+ {
+  "question": "답을 한 번에 주지 않고 조금씩 흘려 보내는 서버 응답은 어떻게 만들어?",
+  "expected_sources": [
+   "07-LLM-서빙-기초/03-D48-비동기와-스트리밍과-생성-제어.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "답변을 조각 단위로 흘려보내는 SSE 응답은 어떻게 만들어?",
+  "expected_sections": [
+   [
+    "07-LLM-서빙-기초/03-D48-비동기와-스트리밍과-생성-제어.md",
+    "5. 답변을 생성되는 대로 보내는 스트리밍"
+   ],
+   [
+    "07-LLM-서빙-기초/03-D48-비동기와-스트리밍과-생성-제어.md",
+    "2. 생성 조각을 SSE 이벤트로 바꾸기"
+   ]
+  ]
+ },
+ {
+  "question": "컨테이너 기술에서 만들어 둔 틀과 실제로 실행 중인 것은 어떻게 달라?",
+  "expected_sources": [
+   "07-LLM-서빙-기초/05-D50-Docker와-컨테이너-서빙.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "Docker 이미지와 컨테이너는 어떻게 달라?",
+  "expected_sections": [
+   [
+    "07-LLM-서빙-기초/05-D50-Docker와-컨테이너-서빙.md",
+    "2. 컨테이너를 실행하는 컴퓨터와 관리 도구"
+   ],
+   [
+    "07-LLM-서빙-기초/05-D50-Docker와-컨테이너-서빙.md",
+    "3. Dockerfile로 이미지를 만드는 과정"
+   ]
+  ]
+ },
+ {
+  "question": "요청을 앞에서 받아 넘겨주는 서버를 둘 때 뒤쪽 서버 포트는 어떻게 맞춰?",
+  "expected_sources": [
+   "07-LLM-서빙-기초/06-D51-API-게이트웨이와-무중단-배포.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "게이트웨이를 앞에 둘 때 백엔드 포트는 어떻게 설정해?",
+  "expected_sections": [
+   [
+    "07-LLM-서빙-기초/06-D51-API-게이트웨이와-무중단-배포.md",
+    "공부하며 나눈 질문과 실습 기록"
+   ]
+  ]
+ },
+ {
+  "question": "4비트 정규분포 기반 숫자 형식이 뭐야?",
+  "expected_sources": [
+   "08-LLM-서빙-심화/02-D54-양자화의-원리.md",
+   "05-LLM-활용/10-QLoRA와-미세조정-평가.md",
+   "08-LLM-서빙-심화/04-D56-GPTQ와-AWQ.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "NF4 양자화가 뭐야?",
+  "expected_sections": [
+   [
+    "08-LLM-서빙-심화/02-D54-양자화의-원리.md",
+    "5. NF4의 대표값과 이중 양자화"
+   ],
+   [
+    "08-LLM-서빙-심화/02-D54-양자화의-원리.md",
+    "1. NF4 저장과 계산 형식 설정"
+   ],
+   [
+    "05-LLM-활용/10-QLoRA와-미세조정-평가.md",
+    "3. 기본 가중치를 4비트로 보관하는 QLoRA"
+   ],
+   [
+    "08-LLM-서빙-심화/04-D56-GPTQ와-AWQ.md",
+    "5. 비트 수와 그룹 크기 등 양자화 설정의 의미"
+   ]
+  ]
+ },
+ {
+  "question": "가지치기랑 큰 모델을 작은 모델이 따라 배우게 하는 방법은 각각 뭘 줄이는 거야?",
+  "expected_sources": [
+   "08-LLM-서빙-심화/03-D55-프루닝과-지식-증류.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "프루닝과 지식 증류는 각각 무엇을 줄이는 방법이야?",
+  "expected_sections": [
+   [
+    "08-LLM-서빙-심화/03-D55-프루닝과-지식-증류.md",
+    "1. 프루닝과 지식 증류를 사용하는 상황"
+   ],
+   [
+    "08-LLM-서빙-심화/03-D55-프루닝과-지식-증류.md",
+    "5. 큰 모델의 답변을 작은 모델에 학습시키는 지식 증류"
+   ]
+  ]
+ },
+ {
+  "question": "클라우드 GPU 대여 서비스에서 멈춤과 완전 삭제는 비용이나 데이터 면에서 뭐가 달라?",
+  "expected_sources": [
+   "08-LLM-서빙-심화/04-D56-GPTQ와-AWQ.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "RunPod에서 Stop과 Terminate는 뭐가 달라?",
+  "expected_sections": [
+   [
+    "08-LLM-서빙-심화/04-D56-GPTQ와-AWQ.md",
+    "12. 저장과 Runpod 종료"
+   ]
+  ]
+ },
+ {
+  "question": "신경 일부를 무작위로 끄는 기법이 과적합을 줄이는 이유와 추론할 때 동작은?",
+  "expected_sources": [
+   "02-머신러닝과-딥러닝-기초/03-03-Dropout과-BatchNorm.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "Dropout을 적용하면 과적합이 줄어드는 이유와 평가 모드에서는 어떻게 작동하나요?",
+  "expected_sections": [
+   [
+    "02-머신러닝과-딥러닝-기초/03-03-Dropout과-BatchNorm.md",
+    "2. Dropout의 무작위 제거와 출력 크기 조정"
+   ]
+  ]
+ },
+ {
+  "question": "검색 기반 답변에서 문서를 잘게 나누는 일과 벡터로 바꾸는 일은 각각 왜 해?",
+  "expected_sources": [
+   "05-LLM-활용/01-RAG의-원리와-LangChain.md",
+   "07-LLM-서빙-기초/07-D52-학습노트-RAG-챗봇.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "RAG에서 청킹과 임베딩의 역할은 무엇인가요?",
+  "expected_sections": [
+   [
+    "05-LLM-활용/01-RAG의-원리와-LangChain.md",
+    "2. 문서를 검색하기 좋은 단위로 준비하는 방법"
+   ],
+   [
+    "05-LLM-활용/01-RAG의-원리와-LangChain.md",
+    "3. 표현이 다른 질문과 문서를 연결하는 임베딩"
+   ],
+   [
+    "07-LLM-서빙-기초/07-D52-학습노트-RAG-챗봇.md",
+    "1. 자료 준비와 질문 처리를 나누는 이유"
+   ]
+  ]
+ },
+ {
+  "question": "사후 4비트 압축 방법 두 가지는 각각 어떤 정보를 보고 가중치를 줄여?",
+  "expected_sources": [
+   "08-LLM-서빙-심화/04-D56-GPTQ와-AWQ.md",
+   "08-LLM-서빙-심화/02-D54-양자화의-원리.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "GPTQ와 AWQ는 어떤 오차나 정보를 이용해서 양자화하나요?",
+  "expected_sections": [
+   [
+    "08-LLM-서빙-심화/04-D56-GPTQ와-AWQ.md",
+    "3. GPTQ가 양자화 오차를 보상하는 방법"
+   ],
+   [
+    "08-LLM-서빙-심화/04-D56-GPTQ와-AWQ.md",
+    "4. AWQ가 활성값을 이용해 중요한 채널을 보호하는 방법"
+   ]
+  ]
+ },
+ {
+  "question": "여러 요청을 한꺼번에 처리하다 하나가 끝나면 그 빈자리를 어떻게 채워?",
+  "expected_sources": [
+   "08-LLM-서빙-심화/05-D57-vLLM과-연속-배칭.md",
+   "08-LLM-서빙-심화/07-D59-TensorRT-LLM과-서빙-벤치마킹.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "vLLM의 연속 배칭은 끝난 요청 자리에 새 요청을 어떻게 넣나요?",
+  "expected_sections": [
+   [
+    "08-LLM-서빙-심화/05-D57-vLLM과-연속-배칭.md",
+    "2. 길이가 다른 답변을 처리하는 연속 배칭"
+   ],
+   [
+    "08-LLM-서빙-심화/05-D57-vLLM과-연속-배칭.md",
+    "1. 정적 배칭과 연속 배칭의 완료 스텝"
+   ],
+   [
+    "08-LLM-서빙-심화/07-D59-TensorRT-LLM과-서빙-벤치마킹.md",
+    "2장. GPU 메모리 관리와 여러 요청의 동시 처리"
+   ],
+   [
+    "08-LLM-서빙-심화/07-D59-TensorRT-LLM과-서빙-벤치마킹.md",
+    "4. 인플라이트 배칭과 토큰 예산"
+   ]
+  ]
+ },
+ {
+  "question": "대화형 모델 서빙에서 앞에 쌓아 두는 키·값 저장 공간 크기는 어떻게 계산하고 헤드 묶음 방식은 어떻게 반영돼?",
+  "expected_sources": [
+   "08-LLM-서빙-심화/06-D58-KV-캐시와-서빙-용량.md",
+   "08-LLM-서빙-심화/01-D53-GPU-메모리와-LLM-추론.md",
+   "05-LLM-활용/09-모델의-선택과-메모리와-비용.md",
+   "08-LLM-서빙-심화/LLM 추론의 원리와 GPU 메모리 관리학습 내용 정리.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "KV 캐시 메모리 사용량을 계산하는 수식과 GQA의 KV head 수는 어떻게 쓰이나요?",
+  "expected_sections": [
+   [
+    "08-LLM-서빙-심화/06-D58-KV-캐시와-서빙-용량.md",
+    "7. KV 캐시의 메모리와 양자화"
+   ],
+   [
+    "08-LLM-서빙-심화/06-D58-KV-캐시와-서빙-용량.md",
+    "10. 메모리 계산에서 실제 운영 용량까지"
+   ],
+   [
+    "08-LLM-서빙-심화/01-D53-GPU-메모리와-LLM-추론.md",
+    "4. 가중치와 요청에 필요한 GPU 메모리"
+   ],
+   [
+    "05-LLM-활용/09-모델의-선택과-메모리와-비용.md",
+    "4. 입력 길이와 동시 요청이 KV 캐시를 늘리는 이유"
+   ],
+   [
+    "05-LLM-활용/09-모델의-선택과-메모리와-비용.md",
+    "1. 가중치와 KV 캐시를 따로 계산하기"
+   ],
+   [
+    "08-LLM-서빙-심화/LLM 추론의 원리와 GPU 메모리 관리학습 내용 정리.md",
+    "3. KV Cache 메모리를 효율적으로 관리하는 방법"
+   ]
+  ]
+ },
+ {
+  "question": "첫 글자가 나오기까지 시간, 글자당 시간, 글자 사이 간격은 각각 뭘 재는 거야?",
+  "expected_sources": [
+   "08-LLM-서빙-심화/07-D59-TensorRT-LLM과-서빙-벤치마킹.md",
+   "08-LLM-서빙-심화/05-D57-vLLM과-연속-배칭.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "TTFT TPOT ITL은 각각 무엇을 측정하나요?",
+  "expected_sections": [
+   [
+    "08-LLM-서빙-심화/07-D59-TensorRT-LLM과-서빙-벤치마킹.md",
+    "6. 첫 응답, 출력 간격, 처리량의 의미"
+   ]
+  ]
+ },
+ {
+  "question": "A40 장비에서 두 서빙 엔진을 비교했을 때 최고 처리 속도와 채점 결과는 어땠어?",
+  "expected_sources": [
+   "08-LLM-서빙-심화/D59_LLM_serving_summary.md",
+   "08-LLM-서빙-심화/07-D59-TensorRT-LLM과-서빙-벤치마킹.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "D59 A40 실습에서 vLLM과 TensorRT-LLM의 최대 출력 처리량과 품질 점수는 얼마였나요?",
+  "expected_sections": [
+   [
+    "08-LLM-서빙-심화/D59_LLM_serving_summary.md",
+    "3장. 두 엔진의 성능과 품질 결과"
+   ],
+   [
+    "08-LLM-서빙-심화/D59_LLM_serving_summary.md",
+    "Ⅰ. A4 1장 핵심 요약"
+   ],
+   [
+    "08-LLM-서빙-심화/07-D59-TensorRT-LLM과-서빙-벤치마킹.md",
+    "실습 결과 정리"
+   ]
+  ]
+ },
+ {
+  "question": "파이썬 웹 API에서 키 없는 요청을 의존성 주입으로 막는 코드 예시 있어?",
+  "expected_sources": [
+   "07-LLM-서빙-기초/04-D49-Streamlit과-인증과-이미지-추론.md"
+  ],
+  "origin": "paraphrase",
+  "paraphrase_of": "FastAPI에서 API Key를 Depends로 확인하는 예시는?",
+  "expected_sections": [
+   [
+    "07-LLM-서빙-기초/04-D49-Streamlit과-인증과-이미지-추론.md",
+    "4. 추론 전에 호출자를 확인하는 인증"
+   ],
+   [
+    "07-LLM-서빙-기초/04-D49-Streamlit과-인증과-이미지-추론.md",
+    "3. 화면과 인증을 연결할 때 확인할 도구"
+   ]
+  ]
+ }
+]

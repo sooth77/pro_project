@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "documents": 70,
+  "chunks": 2254,
+  "raw_documents_hashed": 78,
+  "source_hashes_unchanged": true,
+  "preserved_code_blocks": 252,
+  "preserved_table_rows": 1241,
+  "preserved_math_blocks": 39,
+  "duplicates_merged": 21,
+  "navigation_lines_removed": 742,
+  "toc_lines_removed": 375,
+  "model_files_hash_verified": 11,
+  "attachments_not_embedded": 12,
+  "chunk_kinds": {
+    "prose": 1679,
+    "code": 252,
+    "table": 284,
+    "math": 39
+  }
+}

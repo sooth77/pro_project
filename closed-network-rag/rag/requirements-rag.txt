@@ -1,0 +1,10 @@
+# 검색(rag/retrieval.py)과 LangGraph 흐름(rag/graph.py)에 필요한 패키지. 루트 requirements.txt에 더해 설치한다.
+# 폐쇄망: 인터넷 되는 곳에서 `pip download -r requirements.txt -r rag/requirements-rag.txt -d wheels/`로 받아 가서
+#         `pip install --no-index --find-links wheels/ -r ...`로 설치한다.
+kiwipiepy==0.24.1
+kiwipiepy_model==0.24.0
+langchain-core==1.8.0
+langchain-openai==1.8.0
+langfuse==5.2.0
+langgraph==1.2.22
+rank-bm25==0.2.2

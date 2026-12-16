@@ -1,0 +1,39 @@
+| 점수 | 값 | 설명 |
+|:--|--:|:--|
+| all/note_mrr | 0.8833 | 전체 · 정답 노트 MRR · 질문 45개 |
+| all/section_mrr | 0.7556 | 전체 · 정답 절 MRR · 질문 45개 |
+| all/required_recall | 0.7111 | 전체 · 필요한 노트 재현율(여러 개념 질문) · 질문 45개 |
+| all/all_required_rate | 0.4667 | 전체 · 필요한 노트를 모두 찾은 비율(여러 개념 질문) · 질문 45개 |
+| all/grounded_rate | 1.0 | 전체 · 근거 확인 통과 비율 · 질문 45개 |
+| all/cites_expected_rate | 0.9333 | 전체 · 정답 노트 인용 비율 · 질문 45개 |
+| all/not_found_rate | 0.0 | 전체 · 모른다고 답한 비율 · 질문 45개 |
+| all/ttft_mean | 1.3802 | 전체 · 첫 글자까지 평균 시간(초) · 질문 45개 |
+| all/ttft_p90 | 1.441 | 전체 · 첫 글자까지 시간의 90번째 백분위(초). 느린 질문 10%의 경계 · 질문 45개 |
+| all/total_mean | 3.4962 | 전체 · 질문당 평균 처리 시간(초) · 질문 45개 |
+| original/note_mrr | 1.0 | 원래 질문 · 정답 노트 MRR · 질문 15개 |
+| original/section_mrr | 0.85 | 원래 질문 · 정답 절 MRR · 질문 15개 |
+| original/grounded_rate | 1.0 | 원래 질문 · 근거 확인 통과 비율 · 질문 15개 |
+| original/cites_expected_rate | 1.0 | 원래 질문 · 정답 노트 인용 비율 · 질문 15개 |
+| original/not_found_rate | 0.0 | 원래 질문 · 모른다고 답한 비율 · 질문 15개 |
+| original/ttft_mean | 1.1533 | 원래 질문 · 첫 글자까지 평균 시간(초) · 질문 15개 |
+| original/ttft_p90 | 1.385 | 원래 질문 · 첫 글자까지 시간의 90번째 백분위(초). 느린 질문 10%의 경계 · 질문 15개 |
+| original/total_mean | 2.9233 | 원래 질문 · 질문당 평균 처리 시간(초) · 질문 15개 |
+| paraphrase/note_mrr | 0.7167 | 다르게 말한 질문 · 정답 노트 MRR · 질문 15개 |
+| paraphrase/section_mrr | 0.55 | 다르게 말한 질문 · 정답 절 MRR · 질문 15개 |
+| paraphrase/grounded_rate | 1.0 | 다르게 말한 질문 · 근거 확인 통과 비율 · 질문 15개 |
+| paraphrase/cites_expected_rate | 0.8667 | 다르게 말한 질문 · 정답 노트 인용 비율 · 질문 15개 |
+| paraphrase/not_found_rate | 0.0 | 다르게 말한 질문 · 모른다고 답한 비율 · 질문 15개 |
+| paraphrase/ttft_mean | 1.0979 | 다르게 말한 질문 · 첫 글자까지 평균 시간(초) · 질문 15개 |
+| paraphrase/ttft_p90 | 1.395 | 다르게 말한 질문 · 첫 글자까지 시간의 90번째 백분위(초). 느린 질문 10%의 경계 · 질문 15개 |
+| paraphrase/total_mean | 2.946 | 다르게 말한 질문 · 질문당 평균 처리 시간(초) · 질문 15개 |
+| multi/note_mrr | 0.9333 | 여러 개념 연결 질문 · 정답 노트 MRR · 질문 15개 |
+| multi/section_mrr | 0.8667 | 여러 개념 연결 질문 · 정답 절 MRR · 질문 15개 |
+| multi/required_recall | 0.7111 | 여러 개념 연결 질문 · 필요한 노트 재현율(여러 개념 질문) · 질문 15개 |
+| multi/all_required_rate | 0.4667 | 여러 개념 연결 질문 · 필요한 노트를 모두 찾은 비율(여러 개념 질문) · 질문 15개 |
+| multi/grounded_rate | 1.0 | 여러 개념 연결 질문 · 근거 확인 통과 비율 · 질문 15개 |
+| multi/cites_expected_rate | 0.9333 | 여러 개념 연결 질문 · 정답 노트 인용 비율 · 질문 15개 |
+| multi/not_found_rate | 0.0 | 여러 개념 연결 질문 · 모른다고 답한 비율 · 질문 15개 |
+| multi/ttft_mean | 1.8895 | 여러 개념 연결 질문 · 첫 글자까지 평균 시간(초) · 질문 15개 |
+| multi/ttft_p90 | 1.578 | 여러 개념 연결 질문 · 첫 글자까지 시간의 90번째 백분위(초). 느린 질문 10%의 경계 · 질문 15개 |
+| multi/total_mean | 4.6193 | 여러 개념 연결 질문 · 질문당 평균 처리 시간(초) · 질문 15개 |
+| all/errors | 91.0 | 오류가 난 질문 수 |

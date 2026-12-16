@@ -1,0 +1,247 @@
+[
+  {
+    "name": "all/note_mrr",
+    "value": 0.8553,
+    "comment": "전체 · 정답 노트 MRR · 질문 136개"
+  },
+  {
+    "name": "all/section_mrr",
+    "value": 0.7066,
+    "comment": "전체 · 정답 절 MRR · 질문 136개"
+  },
+  {
+    "name": "all/required_recall",
+    "value": 0.7333,
+    "comment": "전체 · 필요한 노트 재현율(여러 개념 질문) · 질문 136개"
+  },
+  {
+    "name": "all/all_required_rate",
+    "value": 0.45,
+    "comment": "전체 · 필요한 노트를 모두 찾은 비율(여러 개념 질문) · 질문 136개"
+  },
+  {
+    "name": "all/grounded_rate",
+    "value": 1.0,
+    "comment": "전체 · 근거 확인 통과 비율 · 질문 136개"
+  },
+  {
+    "name": "all/cites_expected_rate",
+    "value": 0.8897,
+    "comment": "전체 · 정답 노트 인용 비율 · 질문 136개"
+  },
+  {
+    "name": "all/not_found_rate",
+    "value": 0.0294,
+    "comment": "전체 · 모른다고 답한 비율 · 질문 136개"
+  },
+  {
+    "name": "all/ttft_mean",
+    "value": 0.8554,
+    "comment": "전체 · 첫 글자까지 평균 시간(초) · 질문 136개"
+  },
+  {
+    "name": "all/ttft_p90",
+    "value": 1.502,
+    "comment": "전체 · 첫 글자까지 시간의 90번째 백분위(초). 느린 질문 10%의 경계 · 질문 136개"
+  },
+  {
+    "name": "all/total_mean",
+    "value": 2.8219,
+    "comment": "전체 · 질문당 평균 처리 시간(초) · 질문 136개"
+  },
+  {
+    "name": "original/note_mrr",
+    "value": 1.0,
+    "comment": "원래 질문 · 정답 노트 MRR · 질문 58개"
+  },
+  {
+    "name": "original/section_mrr",
+    "value": 0.8612,
+    "comment": "원래 질문 · 정답 절 MRR · 질문 58개"
+  },
+  {
+    "name": "original/grounded_rate",
+    "value": 1.0,
+    "comment": "원래 질문 · 근거 확인 통과 비율 · 질문 58개"
+  },
+  {
+    "name": "original/cites_expected_rate",
+    "value": 0.9828,
+    "comment": "원래 질문 · 정답 노트 인용 비율 · 질문 58개"
+  },
+  {
+    "name": "original/not_found_rate",
+    "value": 0.0,
+    "comment": "원래 질문 · 모른다고 답한 비율 · 질문 58개"
+  },
+  {
+    "name": "original/ttft_mean",
+    "value": 0.5627,
+    "comment": "원래 질문 · 첫 글자까지 평균 시간(초) · 질문 58개"
+  },
+  {
+    "name": "original/ttft_p90",
+    "value": 1.078,
+    "comment": "원래 질문 · 첫 글자까지 시간의 90번째 백분위(초). 느린 질문 10%의 경계 · 질문 58개"
+  },
+  {
+    "name": "original/total_mean",
+    "value": 2.3553,
+    "comment": "원래 질문 · 질문당 평균 처리 시간(초) · 질문 58개"
+  },
+  {
+    "name": "paraphrase/note_mrr",
+    "value": 0.696,
+    "comment": "다르게 말한 질문 · 정답 노트 MRR · 질문 58개"
+  },
+  {
+    "name": "paraphrase/section_mrr",
+    "value": 0.5241,
+    "comment": "다르게 말한 질문 · 정답 절 MRR · 질문 58개"
+  },
+  {
+    "name": "paraphrase/grounded_rate",
+    "value": 1.0,
+    "comment": "다르게 말한 질문 · 근거 확인 통과 비율 · 질문 58개"
+  },
+  {
+    "name": "paraphrase/cites_expected_rate",
+    "value": 0.7931,
+    "comment": "다르게 말한 질문 · 정답 노트 인용 비율 · 질문 58개"
+  },
+  {
+    "name": "paraphrase/not_found_rate",
+    "value": 0.0517,
+    "comment": "다르게 말한 질문 · 모른다고 답한 비율 · 질문 58개"
+  },
+  {
+    "name": "paraphrase/ttft_mean",
+    "value": 1.1017,
+    "comment": "다르게 말한 질문 · 첫 글자까지 평균 시간(초) · 질문 58개"
+  },
+  {
+    "name": "paraphrase/ttft_p90",
+    "value": 1.713,
+    "comment": "다르게 말한 질문 · 첫 글자까지 시간의 90번째 백분위(초). 느린 질문 10%의 경계 · 질문 58개"
+  },
+  {
+    "name": "paraphrase/total_mean",
+    "value": 2.9076,
+    "comment": "다르게 말한 질문 · 질문당 평균 처리 시간(초) · 질문 58개"
+  },
+  {
+    "name": "multi/note_mrr",
+    "value": 0.8975,
+    "comment": "여러 개념 연결 질문 · 정답 노트 MRR · 질문 20개"
+  },
+  {
+    "name": "multi/section_mrr",
+    "value": 0.7875,
+    "comment": "여러 개념 연결 질문 · 정답 절 MRR · 질문 20개"
+  },
+  {
+    "name": "multi/required_recall",
+    "value": 0.7333,
+    "comment": "여러 개념 연결 질문 · 필요한 노트 재현율(여러 개념 질문) · 질문 20개"
+  },
+  {
+    "name": "multi/all_required_rate",
+    "value": 0.45,
+    "comment": "여러 개념 연결 질문 · 필요한 노트를 모두 찾은 비율(여러 개념 질문) · 질문 20개"
+  },
+  {
+    "name": "multi/grounded_rate",
+    "value": 1.0,
+    "comment": "여러 개념 연결 질문 · 근거 확인 통과 비율 · 질문 20개"
+  },
+  {
+    "name": "multi/cites_expected_rate",
+    "value": 0.9,
+    "comment": "여러 개념 연결 질문 · 정답 노트 인용 비율 · 질문 20개"
+  },
+  {
+    "name": "multi/not_found_rate",
+    "value": 0.05,
+    "comment": "여러 개념 연결 질문 · 모른다고 답한 비율 · 질문 20개"
+  },
+  {
+    "name": "multi/ttft_mean",
+    "value": 0.9903,
+    "comment": "여러 개념 연결 질문 · 첫 글자까지 평균 시간(초) · 질문 20개"
+  },
+  {
+    "name": "multi/ttft_p90",
+    "value": 1.422,
+    "comment": "여러 개념 연결 질문 · 첫 글자까지 시간의 90번째 백분위(초). 느린 질문 10%의 경계 · 질문 20개"
+  },
+  {
+    "name": "multi/total_mean",
+    "value": 3.9265,
+    "comment": "여러 개념 연결 질문 · 질문당 평균 처리 시간(초) · 질문 20개"
+  },
+  {
+    "name": "route_direct/count",
+    "value": 69.0,
+    "comment": "갈림길 direct · 이 길로 간 질문 수"
+  },
+  {
+    "name": "route_direct/ttft_mean",
+    "value": 0.4415,
+    "comment": "갈림길 direct · 첫 글자까지 평균(초)"
+  },
+  {
+    "name": "route_direct/note_mrr",
+    "value": 0.9758,
+    "comment": "갈림길 direct · 정답 노트 MRR"
+  },
+  {
+    "name": "route_multi/count",
+    "value": 30.0,
+    "comment": "갈림길 multi · 이 길로 간 질문 수"
+  },
+  {
+    "name": "route_multi/ttft_mean",
+    "value": 1.2303,
+    "comment": "갈림길 multi · 첫 글자까지 평균(초)"
+  },
+  {
+    "name": "route_multi/note_mrr",
+    "value": 0.7328,
+    "comment": "갈림길 multi · 정답 노트 MRR"
+  },
+  {
+    "name": "route_multi_one/count",
+    "value": 1.0,
+    "comment": "갈림길 multi_one · 이 길로 간 질문 수"
+  },
+  {
+    "name": "route_multi_one/ttft_mean",
+    "value": 0.703,
+    "comment": "갈림길 multi_one · 첫 글자까지 평균(초)"
+  },
+  {
+    "name": "route_multi_one/note_mrr",
+    "value": 0.5,
+    "comment": "갈림길 multi_one · 정답 노트 MRR"
+  },
+  {
+    "name": "route_rewrite/count",
+    "value": 36.0,
+    "comment": "갈림길 rewrite · 이 길로 간 질문 수"
+  },
+  {
+    "name": "route_rewrite/ttft_mean",
+    "value": 1.3407,
+    "comment": "갈림길 rewrite · 첫 글자까지 평균(초)"
+  },
+  {
+    "name": "route_rewrite/note_mrr",
+    "value": 0.7361,
+    "comment": "갈림길 rewrite · 정답 노트 MRR"
+  },
+  {
+    "name": "all/errors",
+    "value": 0.0,
+    "comment": "오류가 난 질문 수"
+  }
+]

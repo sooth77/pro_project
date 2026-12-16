@@ -1,0 +1,31 @@
+# 파이썬 · 맥
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 키와 환경 설정 (Langfuse 키는 환경 변수로만)
+.env
+.env.*
+*.keys
+
+# 노트 원문 · 조각 · 벡터 인덱스 (벡터 DB에도 조각 원문이 들어 있음)
+cleaned_notes/
+data/prepared/
+indexes/
+
+# 반입·반출 파일, Colab 결과 원본 (단계별 기록에 조각 원문이 들어 있음)
+colab/*.zip
+wheels/
+rag/runs/
+**/answers.jsonl
+**/answers.md
+
+# 예전 실험 결과와 로그
+rag/_backup_*/
+rag/eval_result*
+rag/*.log
+
+# 사람 채점표: EXAONE의 답 원문이 들어 있다 (일치율 결과 human_agreement.json만 올린다)
+human_grades.csv
+human_grades.key.json

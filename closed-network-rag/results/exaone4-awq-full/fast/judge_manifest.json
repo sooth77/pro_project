@@ -1,0 +1,21 @@
+{
+  "judge_version": "judge.1",
+  "judge": {
+    "repo": "cyankiwi/Qwen3.8-27B-AWQ-INT4",
+    "served_name": "judge",
+    "path": "cyankiwi/Qwen3.8-27B-AWQ-INT4",
+    "max_model_len": 16384
+  },
+  "finished_at": "2026-12-15 07:25:26",
+  "answers_sha256": "40b9f446e9692d6043743acc9d10bb9226bee28e275222490f60eaf97be3c60e",
+  "keypoints_sha256": "dfa5cbff6588766c36f4225e59daee652c55db3c7d89a52fa3c6b8d70bfaca8b",
+  "keypoints_reviewed": 48,
+  "dev_per_set": 15,
+  "files": {
+    "judge_scores.jsonl": "d79e2d00fb8aad8b8eea840d04922afd2d7e580aff8be0e3ef58042fedc1cb9e",
+    "judge_pair.jsonl": "9daf80d924279cb5cdbea0955d8c8c5de1a2c0aa6d6d82702c2d303eed0a10c3",
+    "judge_run_scores.json": "0ec4bfe8eeb3e5f3c4d0a4cb52e055ec9b9019b0504f39a784c7ee63c883ac7a"
+  },
+  "keypoints_sha256_at_grading": "06ec0e5fdeee49773faa0452e4b2ab015af0089719a0bf5b00feaae246b57f0f",
+  "keypoints_note": "채점 뒤 메모 칸에 검토자 표기(LLM Judge 검토 (Opus))만 바꿨다. 요점과 검토 칸은 채점할 때와 같다."
+}

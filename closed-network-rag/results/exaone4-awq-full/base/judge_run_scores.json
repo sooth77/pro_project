@@ -1,0 +1,142 @@
+[
+  {
+    "name": "judge/all/coverage_mean",
+    "value": 0.4755,
+    "comment": "Judge · all · 채점 요점을 담은 비율 평균 · 답 136개"
+  },
+  {
+    "name": "judge/all/wrong_rate",
+    "value": 0.0588,
+    "comment": "Judge · all · 노트와 어긋나는 내용이 있는 답의 비율 · 답 136개"
+  },
+  {
+    "name": "judge/all/links_rate",
+    "value": 0.35,
+    "comment": "Judge · all · 여러 개념 질문: 관계를 설명한 비율 · 답 136개"
+  },
+  {
+    "name": "judge/all/keypoints_reviewed",
+    "value": 0.6691,
+    "comment": "Judge · all · 사람이 검토한 채점표로 채점한 비율"
+  },
+  {
+    "name": "judge/dev/coverage_mean",
+    "value": 0.5185,
+    "comment": "Judge · dev · 채점 요점을 담은 비율 평균 · 답 45개"
+  },
+  {
+    "name": "judge/dev/wrong_rate",
+    "value": 0.0444,
+    "comment": "Judge · dev · 노트와 어긋나는 내용이 있는 답의 비율 · 답 45개"
+  },
+  {
+    "name": "judge/dev/links_rate",
+    "value": 0.4,
+    "comment": "Judge · dev · 여러 개념 질문: 관계를 설명한 비율 · 답 45개"
+  },
+  {
+    "name": "judge/dev/keypoints_reviewed",
+    "value": 0.0,
+    "comment": "Judge · dev · 사람이 검토한 채점표로 채점한 비율"
+  },
+  {
+    "name": "judge/test/coverage_mean",
+    "value": 0.4542,
+    "comment": "Judge · test · 채점 요점을 담은 비율 평균 · 답 91개"
+  },
+  {
+    "name": "judge/test/wrong_rate",
+    "value": 0.0659,
+    "comment": "Judge · test · 노트와 어긋나는 내용이 있는 답의 비율 · 답 91개"
+  },
+  {
+    "name": "judge/test/links_rate",
+    "value": 0.2,
+    "comment": "Judge · test · 여러 개념 질문: 관계를 설명한 비율 · 답 91개"
+  },
+  {
+    "name": "judge/test/keypoints_reviewed",
+    "value": 1.0,
+    "comment": "Judge · test · 사람이 검토한 채점표로 채점한 비율"
+  },
+  {
+    "name": "judge/test-original/coverage_mean",
+    "value": 0.595,
+    "comment": "Judge · test-original · 채점 요점을 담은 비율 평균 · 답 43개"
+  },
+  {
+    "name": "judge/test-original/wrong_rate",
+    "value": 0.0,
+    "comment": "Judge · test-original · 노트와 어긋나는 내용이 있는 답의 비율 · 답 43개"
+  },
+  {
+    "name": "judge/test-original/keypoints_reviewed",
+    "value": 1.0,
+    "comment": "Judge · test-original · 사람이 검토한 채점표로 채점한 비율"
+  },
+  {
+    "name": "judge/test-paraphrase/coverage_mean",
+    "value": 0.3391,
+    "comment": "Judge · test-paraphrase · 채점 요점을 담은 비율 평균 · 답 43개"
+  },
+  {
+    "name": "judge/test-paraphrase/wrong_rate",
+    "value": 0.1163,
+    "comment": "Judge · test-paraphrase · 노트와 어긋나는 내용이 있는 답의 비율 · 답 43개"
+  },
+  {
+    "name": "judge/test-paraphrase/keypoints_reviewed",
+    "value": 1.0,
+    "comment": "Judge · test-paraphrase · 사람이 검토한 채점표로 채점한 비율"
+  },
+  {
+    "name": "judge/test-multi/coverage_mean",
+    "value": 0.2333,
+    "comment": "Judge · test-multi · 채점 요점을 담은 비율 평균 · 답 5개"
+  },
+  {
+    "name": "judge/test-multi/wrong_rate",
+    "value": 0.2,
+    "comment": "Judge · test-multi · 노트와 어긋나는 내용이 있는 답의 비율 · 답 5개"
+  },
+  {
+    "name": "judge/test-multi/links_rate",
+    "value": 0.2,
+    "comment": "Judge · test-multi · 여러 개념 질문: 관계를 설명한 비율 · 답 5개"
+  },
+  {
+    "name": "judge/test-multi/keypoints_reviewed",
+    "value": 1.0,
+    "comment": "Judge · test-multi · 사람이 검토한 채점표로 채점한 비율"
+  },
+  {
+    "name": "judge/all/pair_win_rate",
+    "value": 0.5184,
+    "comment": "두 흐름 비교 · all · 이 흐름이 이긴 비율(같음 0.5) · 질문 136개"
+  },
+  {
+    "name": "judge/all/pair_consistent_rate",
+    "value": 0.8456,
+    "comment": "두 흐름 비교 · all · 순서를 바꿔도 같은 판정이 나온 비율"
+  },
+  {
+    "name": "judge/dev/pair_win_rate",
+    "value": 0.5444,
+    "comment": "두 흐름 비교 · dev · 이 흐름이 이긴 비율(같음 0.5) · 질문 45개"
+  },
+  {
+    "name": "judge/dev/pair_consistent_rate",
+    "value": 0.8222,
+    "comment": "두 흐름 비교 · dev · 순서를 바꿔도 같은 판정이 나온 비율"
+  },
+  {
+    "name": "judge/test/pair_win_rate",
+    "value": 0.5055,
+    "comment": "두 흐름 비교 · test · 이 흐름이 이긴 비율(같음 0.5) · 질문 91개"
+  },
+  {
+    "name": "judge/test/pair_consistent_rate",
+    "value": 0.8571,
+    "comment": "두 흐름 비교 · test · 순서를 바꿔도 같은 판정이 나온 비율"
+  }
+]

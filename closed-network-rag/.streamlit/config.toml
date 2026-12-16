@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+backgroundColor = "#EAF6EC"          # 연한 초록 바탕
+secondaryBackgroundColor = "#D6EEDB" # 표·입력칸 바탕
+primaryColor = "#2E7D32"             # 버튼·선택된 탭
+textColor = "#1F2A21"
+
+[client]
+toolbarMode = "viewer"               # Deploy 버튼 숨김
+
+[browser]
+gatherUsageStats = false             # 사용 통계를 밖으로 보내지 않음
